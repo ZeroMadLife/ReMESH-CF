@@ -1,0 +1,34 @@
+# Python / Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Data, Caches & Checkpoints (exclude large binaries)
+data/
+checkpoints/
+logs/
+*.bin
+*.pkl
+*.pt
+*.pth
+*.npz
+*.npy
+*.h5
+*.zip
+*.tar.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets & Credentials
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets.*

@@ -1,0 +1,17 @@
+name: remesh_cf
+channels:
+  - pytorch
+  - dglteam
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - numpy>=1.23.0,<2.0
+  - scipy>=1.8.1
+  - scikit-learn>=1.1.1
+  - matplotlib>=3.6.0
+  - pip:
+      - torch==1.12.0+cu116
+      - dgl==1.1.2+cu116
+      - tqdm
